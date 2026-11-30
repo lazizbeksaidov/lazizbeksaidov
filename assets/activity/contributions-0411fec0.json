@@ -2,7 +2,7 @@
   "username": "lazizbeksaidov",
   "range": {
     "from": "2025-11-30",
-    "to": "2026-11-29"
+    "to": "2026-11-30"
   },
   "stats": {
     "total": 49,
@@ -1837,6 +1837,11 @@
     },
     {
       "date": "2026-11-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-30",
       "count": 0,
       "level": 0
     }
