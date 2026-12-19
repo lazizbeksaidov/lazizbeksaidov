@@ -1,27 +1,27 @@
 {
   "generator": "contribution-console-v4",
-  "version": "c66f7b3f",
+  "version": "e2b7f675",
   "username": "lazizbeksaidov",
   "range": {
     "from": "2025-12-14",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
   },
   "stats": {
-    "total": 49,
-    "activeDays": 12,
-    "currentStreak": 0,
+    "total": 98,
+    "activeDays": 14,
+    "currentStreak": 2,
     "longestStreak": 3,
     "bestDay": {
-      "date": "2026-04-17",
-      "count": 15
+      "date": "2026-12-18",
+      "count": 25
     }
   },
   "assets": {
-    "dark": "contribution-console-c66f7b3f-dark.svg",
-    "light": "contribution-console-c66f7b3f-light.svg",
-    "mobileDark": "contribution-console-c66f7b3f-mobile-dark.svg",
-    "mobileLight": "contribution-console-c66f7b3f-mobile-light.svg",
-    "data": "contributions-c66f7b3f.json"
+    "dark": "contribution-console-e2b7f675-dark.svg",
+    "light": "contribution-console-e2b7f675-light.svg",
+    "mobileDark": "contribution-console-e2b7f675-mobile-dark.svg",
+    "mobileLight": "contribution-console-e2b7f675-mobile-light.svg",
+    "data": "contributions-e2b7f675.json"
   },
   "regions": [
     {
@@ -30,7 +30,7 @@
       "y": 94,
       "width": 844,
       "height": 108,
-      "minInk": 0.007297297297297298
+      "minInk": 0.008490566037735849
     },
     {
       "label": "stats",
