@@ -1,55 +1,20 @@
 {
   "username": "lazizbeksaidov",
   "range": {
-    "from": "2025-12-14",
-    "to": "2026-12-19"
+    "from": "2025-12-21",
+    "to": "2026-12-20"
   },
   "stats": {
-    "total": 98,
-    "activeDays": 14,
-    "currentStreak": 2,
+    "total": 128,
+    "activeDays": 15,
+    "currentStreak": 3,
     "longestStreak": 3,
     "bestDay": {
-      "date": "2026-12-18",
-      "count": 25
+      "date": "2026-12-19",
+      "count": 53
     }
   },
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-21",
       "count": 0,
@@ -638,7 +603,7 @@
     {
       "date": "2026-04-17",
       "count": 15,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-04-18",
@@ -968,7 +933,7 @@
     {
       "date": "2026-06-22",
       "count": 4,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-06-23",
@@ -1178,7 +1143,7 @@
     {
       "date": "2026-08-03",
       "count": 9,
-      "level": 2
+      "level": 4
     },
     {
       "date": "2026-08-04",
@@ -1203,7 +1168,7 @@
     {
       "date": "2026-08-08",
       "count": 3,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-08-09",
@@ -1213,7 +1178,7 @@
     {
       "date": "2026-08-10",
       "count": 7,
-      "level": 2
+      "level": 4
     },
     {
       "date": "2026-08-11",
@@ -1283,7 +1248,7 @@
     {
       "date": "2026-08-24",
       "count": 3,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-08-25",
@@ -1867,8 +1832,13 @@
     },
     {
       "date": "2026-12-19",
-      "count": 24,
+      "count": 53,
       "level": 4
+    },
+    {
+      "date": "2026-12-20",
+      "count": 1,
+      "level": 1
     }
   ]
 }
