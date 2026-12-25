@@ -15,11 +15,11 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="./assets/activity/contribution-console-97f95a78-mobile-dark.svg">
-    <source media="(max-width: 1100px)" srcset="./assets/activity/contribution-console-97f95a78-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/contribution-console-97f95a78-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/activity/contribution-console-97f95a78-light.svg">
-    <img src="./assets/activity/contribution-console-97f95a78-dark.svg" alt="Lazizbek Saidov public GitHub activity: 137 contributions across 17 active days" width="100%">
+    <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="./assets/activity/contribution-console-02587a0e-mobile-dark.svg">
+    <source media="(max-width: 1100px)" srcset="./assets/activity/contribution-console-02587a0e-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/contribution-console-02587a0e-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity/contribution-console-02587a0e-light.svg">
+    <img src="./assets/activity/contribution-console-02587a0e-dark.svg" alt="Lazizbek Saidov public GitHub activity: 137 contributions across 17 active days" width="100%">
   </picture>
 </p>
 
